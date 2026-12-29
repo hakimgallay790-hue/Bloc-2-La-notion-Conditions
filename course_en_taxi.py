@@ -12,6 +12,7 @@ else:
     print(f"À payer : {prix:.2f} DH")
 
 
+print("testing chqnges in github")
 
     
  
